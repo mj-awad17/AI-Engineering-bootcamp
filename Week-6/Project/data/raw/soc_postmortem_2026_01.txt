@@ -1,0 +1,9 @@
+CONFIDENTIAL SOC POST-MORTEM REPORT: INC-2026-014 (RESTRICTED - SECURITY ADMIN)
+Incident Date: 2026-01-22 | Severity: SEV-2 | Root Cause: Malicious Third-Party OAuth App Consent
+
+Summary:
+At 10:14 UTC on 2026-01-22, a finance contractor authorized an unverified Microsoft 365 OAuth app named 'InvoiceSync Helper' requesting Mail.Read permissions. Splunk rule RULE-IAM-019 detected abnormal Graph API mail export (420 messages in 3 minutes) at 10:21 UTC.
+
+Containment & Remediation:
+- 10:24 UTC: SecOps revoked the enterprise application service principal and invalidated all user refresh tokens (10-minute containment).
+- Corrective Action CAP-441: Restricted M365 user OAuth app consent globally; all third-party OAuth apps now require Security Admin review in Entra ID.

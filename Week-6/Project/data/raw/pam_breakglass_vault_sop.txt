@@ -1,0 +1,7 @@
+PRIVILEGED ACCESS MANAGEMENT (PAM) & BREAK-GLASS CREDENTIAL VAULT SOP (RESTRICTED - SECURITY ADMIN)
+
+1. CyberArk / HashiCorp Vault Checkout Rules
+Production root, AWS Organization management root, and Okta Super-Admin credentials are stored in the hardware-backed SecOps PAM Vault (vault.secops.aegistech.internal). Standard credential checkout requires a linked Jira Incident/Change ticket and expires automatically after 2 hours with automatic password rotation upon check-in.
+
+2. Break-Glass Emergency Procedure
+In the event Okta SSO is completely unreachable, two Security Admins must retrieve the sealed Break-Glass physical safe envelopes in HQ Vault Room B12 (dual-custody requirement). Any use of a break-glass account triggers a real-time PagerDuty page to the CISO and requires a written audit attestation within 24 hours.

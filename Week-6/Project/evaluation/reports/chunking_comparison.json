@@ -1,0 +1,34 @@
+{
+  "configs": {
+    "A": {
+      "chunk_size": 300,
+      "chunk_overlap": 50,
+      "total_chunks": 151,
+      "avg_chunk_chars": 186.9,
+      "max_chunk_chars": 299,
+      "hit_at_1": 0.6,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 0.7833
+    },
+    "B": {
+      "chunk_size": 600,
+      "chunk_overlap": 100,
+      "total_chunks": 85,
+      "avg_chunk_chars": 336.8,
+      "max_chunk_chars": 596,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 1.0
+    },
+    "C": {
+      "chunk_size": 1000,
+      "chunk_overlap": 150,
+      "total_chunks": 61,
+      "avg_chunk_chars": 465.1,
+      "max_chunk_chars": 997,
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_3": 1.0
+    }
+  }
+}

@@ -1,0 +1,2 @@
+LEGACY CISCO ANYCONNECT VPN SETUP GUIDE (v1.0 - SUPERSEDED)
+Notice: This document describes the legacy Cisco AnyConnect VPN gateway (vpn-legacy.aegistech.com) which used RADIUS SMS OTP tokens and split-tunnel routing on port 443. Cisco AnyConnect was decommissioned on December 31, 2025. Employees must use WireGuard-based ZTNA Client (AegisConnect ZTNA v4) documented in vpn_client_guide_v2.md.

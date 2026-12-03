@@ -1,0 +1,7 @@
+role_name,target_system,approval_required,max_grant_duration,mfa_level,notes
+employee_standard,"M365, Slack, ServicePortal",Auto-provisioned via Workday,Duration of Employment,Okta FastPass,Baseline birthright access
+eng_github_write,GitHub Enterprise,Engineering Manager,Annual Access Review,FIDO2 Hardware Key,Requires secure coding training
+it_helpdesk_t1,Okta Helpdesk Admin (Read/Unlock),IT Manager,Quarterly Review,FIDO2 Hardware Key,Cannot reset Security Admin MFA
+it_support_t2,"Intune, Jamf Pro, AD Tier 2",Director of IT,Quarterly Review,FIDO2 + PAM JIT,Admin actions logged to Splunk
+prod_db_read,AWS RDS Production Read Replica,Data Owner + Manager,8 Hours (JIT),FIDO2 + Teleport,Auto-revoked after 8 hours
+security_admin,"SIEM, Panorama, PAM Vault, Break-Glass",CISO + VP Engineering,Monthly Review,Dual FIDO2 + Hardware Bastion,Restricted to SecOps full-time staff

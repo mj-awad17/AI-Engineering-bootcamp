@@ -1,0 +1,10 @@
+REMOVABLE MEDIA, USB STORAGE & DLP ENFORCEMENT POLICY (v1.5)
+
+1. Default USB Mass Storage Block
+USB flash drives, external hard drives, and SD cards are blocked in read/write mode across all corporate Windows and macOS endpoints via CrowdStrike Device Control.
+
+2. Approved Exceptions
+Employees with a documented business need (such as Field Hardware QA or Print Services) may request an encrypted Kingston IronKey D500S hardware-encrypted USB drive via ServicePortal, requiring Director approval and 90-day renewal. Standard USB keyboards, mice, webcams, headsets, and YubiKeys are automatically whitelisted.
+
+3. Data Loss Prevention (DLP)
+All outbound email attachments >10 MB or containing credit card numbers (PAN), SSNs, or API key patterns are automatically quarantined by Microsoft Purview DLP for manager/SecOps review.

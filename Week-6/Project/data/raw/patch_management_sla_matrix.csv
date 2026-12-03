@@ -1,0 +1,6 @@
+cvss_severity,cvss_score_range,remediation_sla,scan_frequency,exception_approver,notes
+Critical (KEV / Exploited),9.0 - 10.0 (CISA KEV),48 hours,Continuous / Daily,CISO Only (max 7 days),Emergency patching overrides freeze windows
+Critical (Standard),9.0 - 10.0,7 days,Daily,CISO or VP SecOps,Includes OS kernel and internet-facing services
+High,7.0 - 8.9,14 days,Weekly,Director of Security,Endpoints quarantined from ZTNA if >14d overdue
+Medium,4.0 - 6.9,30 days,Weekly,IT Engineering Manager,Bundled into monthly Patch Tuesday cycle
+Low,0.1 - 3.9,90 days,Monthly,System Owner,Risk-accepted if no exploit path exists

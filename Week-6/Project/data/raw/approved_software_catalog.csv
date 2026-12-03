@@ -1,0 +1,9 @@
+software_name,category,approval_status,license_model,install_method,notes
+Visual Studio Code,Developer Tools,Approved,Free / Open Source,Company Portal / Self Service,Telemetry disabled by MDM profile
+JetBrains IntelliJ IDEA,Developer Tools,Approved - Manager Signoff,Named User ($169/yr),ServicePortal Request,Requires Engineering cost center
+Docker Desktop,Containers,Approved - Paid Seat,Business Subscription,ServicePortal Request,WSL2 backend required on Windows
+Slack Enterprise,Collaboration,Approved - Standard,Site License,Pre-installed,SSO enforced via Okta
+Zoom Workplace,Video Conferencing,Approved - Standard,Site License,Pre-installed,External recording disabled by default
+1Password Business,Password Manager,Approved - Mandatory,Site License,Pre-installed,Browser extension enforced; replaces KeePass
+CCleaner,System Utility,Prohibited,Blocked by AppLocker,N/A,Banned due to telemetry and supply-chain risk
+TeamViewer,Remote Access,Prohibited,Blocked by Firewall,N/A,Use approved BeyondTrust Remote Support only

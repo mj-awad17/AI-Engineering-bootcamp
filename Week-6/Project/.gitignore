@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+storage/chroma_db/
+storage/index_manifest.json
+.ipynb_checkpoints/

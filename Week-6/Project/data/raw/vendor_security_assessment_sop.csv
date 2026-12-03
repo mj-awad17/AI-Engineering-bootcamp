@@ -1,0 +1,4 @@
+risk_tier,data_access_scope,required_artifacts,review_sla,reassessment_cycle,approval_authority
+Tier 1 (Critical),Stores Confidential/Restricted data or integrates via SSO/API with prod,SOC 2 Type II + ISO 27001 + Pen Test + DPA,15 business days,Annual,CISO + Legal
+Tier 2 (Moderate),Internal data only; Okta SSO SAML required,SOC 2 Type II or SIG Lite + DPA,10 business days,Every 18 months,SecOps GRC Lead
+Tier 3 (Low),Public data only; no internal system integration,Privacy Policy + Security Questionnaire,3 business days,Every 24 months,IT Procurement

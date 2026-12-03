@@ -1,0 +1,11 @@
+AEGISTECH OFFICE SECUREPRINT & MULTIFUNCTION PRINTER GUIDE (v1.1)
+
+1. Print Queue Configuration
+All corporate offices use Aegis-SecurePrint (Follow-Me Printing). Print jobs are held on the encrypted print server (print.aegistech.internal) for 24 hours and automatically purged if uncollected.
+Queue Name: \\print.aegistech.internal\Aegis-FollowMe (Windows) or smb://print.aegistech.internal/Aegis-FollowMe (macOS).
+
+2. Releasing Print Jobs
+Tap your employee RFID badge on any Ricoh or Canon MFP badge reader to release pending jobs. Default print policy enforces duplex (double-sided) and grayscale printing to reduce waste; color printing requires selecting 'Color Override' at the printer touchscreen.
+
+3. Scan-to-Email Limits
+Scanned PDFs sent via Scan-to-Email are capped at 25 MB per message and can only be sent to @aegistech.com addresses. For larger scans, insert an encrypted corporate USB drive or scan directly to your OneDrive folder.

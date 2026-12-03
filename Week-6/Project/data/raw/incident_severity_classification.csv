@@ -1,0 +1,5 @@
+severity,definition,triage_sla,containment_sla,exec_notification,examples
+SEV-1 (Critical),"Active ransomware, confirmed PII/customer data exfiltration, or root compromise",10 minutes,30 minutes,CISO + CEO + Legal within 1 hour,"Ransomware encryption, prod DB breach"
+SEV-2 (High),"Confirmed malware on endpoint, compromised employee credentials, or targeted phishing success",15 minutes,2 hours,CISO within 4 hours,"Phished Okta session, CrowdStrike high alert"
+SEV-3 (Medium),"Blocked malware attempt, policy violation, or suspicious outbound scan",1 hour,8 hours,Weekly SOC summary,"PUP install blocked, unauthorized USB inserted"
+SEV-4 (Low),"False positive alert, generic spam campaign, or minor misconfiguration",4 hours,24 hours,Monthly metrics report,Automated port scan on perimeter

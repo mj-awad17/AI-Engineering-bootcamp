@@ -1,0 +1,7 @@
+vlan_id,vlan_name,subnet_cidr,allowed_inbound_ports,purpose,owner
+10,Corp-Workstations,10.10.0.0/16,None (Client Only),Managed laptops and desktops on 802.1X,NetOps
+20,Corp-Servers-Prod,10.20.0.0/16,"443, 8443",Internal web apps and APIs behind WAF,InfraOps
+30,SecOps-Management,10.30.0.0/20,"22 (Bastion Only), 443","SIEM, PAM vault, jump hosts",SecOps
+40,BYOD-Quarantine,172.20.0.0/16,"80, 443 (Internet Only)",Personal devices isolated from internal subnets,NetOps
+50,VoIP-Conference,10.50.0.0/20,"5061 (SIP-TLS), 10000-20000/UDP",IP phones and Zoom Room appliances,InfraOps
+99,Guest-Internet,192.168.99.0/24,"80, 443",Visitor wireless isolated via DMZ NAT,NetOps

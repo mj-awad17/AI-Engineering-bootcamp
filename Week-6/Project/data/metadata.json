@@ -1,0 +1,302 @@
+[
+  {
+    "source": "laptop_provisioning_sop.pdf",
+    "title": "Corporate Laptop Provisioning & Hardware Refresh SOP",
+    "category": "Endpoint_Support",
+    "version": "v2.1",
+    "effective_date": "2026-01-15",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "pdf"
+  },
+  {
+    "source": "macos_jamf_troubleshooting.md",
+    "title": "macOS Endpoint & Jamf Pro MDM Troubleshooting Runbook",
+    "category": "Endpoint_Support",
+    "version": "v1.4",
+    "effective_date": "2026-02-01",
+    "access_level": "it_support",
+    "status": "active",
+    "file_format": "md"
+  },
+  {
+    "source": "windows_bitlocker_recovery.docx",
+    "title": "Windows 11 BitLocker Recovery & TPM Reset Procedure",
+    "category": "Endpoint_Support",
+    "version": "v1.2",
+    "effective_date": "2025-11-20",
+    "access_level": "it_support",
+    "status": "active",
+    "file_format": "docx"
+  },
+  {
+    "source": "approved_software_catalog.csv",
+    "title": "Approved Corporate Software Catalog & Licensing Tiers",
+    "category": "Endpoint_Support",
+    "version": "v3.0",
+    "effective_date": "2026-03-01",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "csv"
+  },
+  {
+    "source": "printer_scanner_guide.txt",
+    "title": "Office SecurePrint & Multifunction Printer Setup Guide",
+    "category": "Endpoint_Support",
+    "version": "v1.1",
+    "effective_date": "2025-09-10",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "txt"
+  },
+  {
+    "source": "helpdesk_sla_tiers.txt",
+    "title": "IT Helpdesk Support Tiers, SLAs & Escalation Matrix",
+    "category": "Endpoint_Support",
+    "version": "v2.0",
+    "effective_date": "2026-01-05",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "txt"
+  },
+  {
+    "source": "vpn_client_guide_v1.txt",
+    "title": "Legacy Cisco AnyConnect VPN Setup Guide (DEPRECATED)",
+    "category": "Network_VPN",
+    "version": "v1.0",
+    "effective_date": "2023-04-01",
+    "access_level": "employee",
+    "status": "superseded",
+    "file_format": "txt"
+  },
+  {
+    "source": "vpn_client_guide_v2.md",
+    "title": "AegisConnect ZTNA VPN Client Setup & Troubleshooting Guide",
+    "category": "Network_VPN",
+    "version": "v2.0",
+    "effective_date": "2026-01-10",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "md"
+  },
+  {
+    "source": "corporate_wifi_eduroam_policy.pdf",
+    "title": "Corporate Wi-Fi SSID Architecture & Guest Network Policy",
+    "category": "Network_VPN",
+    "version": "v2.3",
+    "effective_date": "2025-12-01",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "pdf"
+  },
+  {
+    "source": "vlan_firewall_ports.csv",
+    "title": "Internal VLAN Segmentation & Approved Firewall Port Matrix",
+    "category": "Network_VPN",
+    "version": "v1.8",
+    "effective_date": "2026-02-12",
+    "access_level": "it_support",
+    "status": "active",
+    "file_format": "csv"
+  },
+  {
+    "source": "dns_dhcp_troubleshooting.docx",
+    "title": "Internal DNS Split-Horizon & DHCP Lease Troubleshooting",
+    "category": "Network_VPN",
+    "version": "v1.3",
+    "effective_date": "2025-10-18",
+    "access_level": "it_support",
+    "status": "active",
+    "file_format": "docx"
+  },
+  {
+    "source": "emergency_firewall_blocklist_sop.md",
+    "title": "Emergency Firewall IP/Domain Blocklist & BGP Sinkhole SOP",
+    "category": "Network_VPN",
+    "version": "v1.5",
+    "effective_date": "2026-02-25",
+    "access_level": "security_admin",
+    "status": "active",
+    "file_format": "md"
+  },
+  {
+    "source": "password_policy_2023_v1.pdf",
+    "title": "Enterprise Password & Authentication Policy 2023 (SUPERSEDED)",
+    "category": "Identity_IAM",
+    "version": "v1.0",
+    "effective_date": "2023-03-01",
+    "access_level": "employee",
+    "status": "superseded",
+    "file_format": "pdf"
+  },
+  {
+    "source": "password_policy_2025_v2.pdf",
+    "title": "Enterprise Passwordless & Authentication Standard 2025",
+    "category": "Identity_IAM",
+    "version": "v2.0",
+    "effective_date": "2025-10-01",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "pdf"
+  },
+  {
+    "source": "okta_mfa_enrollment_guide.md",
+    "title": "Okta FastPass & YubiKey FIDO2 Enrollment Guide",
+    "category": "Identity_IAM",
+    "version": "v2.2",
+    "effective_date": "2026-01-20",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "md"
+  },
+  {
+    "source": "rbac_access_request_matrix.csv",
+    "title": "Role-Based Access Control (RBAC) Entitlement & Approval Matrix",
+    "category": "Identity_IAM",
+    "version": "v1.9",
+    "effective_date": "2026-02-05",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "csv"
+  },
+  {
+    "source": "ad_account_unlock_runbook.docx",
+    "title": "Active Directory & Entra ID Account Unlock and Offboarding Runbook",
+    "category": "Identity_IAM",
+    "version": "v1.6",
+    "effective_date": "2026-01-28",
+    "access_level": "it_support",
+    "status": "active",
+    "file_format": "docx"
+  },
+  {
+    "source": "pam_breakglass_vault_sop.txt",
+    "title": "Privileged Access Management (PAM) & Break-Glass Credential Vault SOP",
+    "category": "Identity_IAM",
+    "version": "v2.0",
+    "effective_date": "2026-02-18",
+    "access_level": "security_admin",
+    "status": "active",
+    "file_format": "txt"
+  },
+  {
+    "source": "phishing_reporting_employee_guide.md",
+    "title": "How to Spot and Report Phishing & Suspicious Messages",
+    "category": "Incident_Response",
+    "version": "v2.0",
+    "effective_date": "2026-01-12",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "md"
+  },
+  {
+    "source": "lost_stolen_device_protocol.pdf",
+    "title": "Lost or Stolen Corporate Device Reporting & Remote Wipe Policy",
+    "category": "Incident_Response",
+    "version": "v1.7",
+    "effective_date": "2025-11-05",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "pdf"
+  },
+  {
+    "source": "incident_severity_classification.csv",
+    "title": "Security Incident Severity Classification & Notification Matrix",
+    "category": "Incident_Response",
+    "version": "v2.4",
+    "effective_date": "2026-02-01",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "csv"
+  },
+  {
+    "source": "ransomware_containment_playbook.md",
+    "title": "Ransomware Detection & Host Isolation Playbook (RESTRICTED)",
+    "category": "Incident_Response",
+    "version": "v3.1",
+    "effective_date": "2026-02-20",
+    "access_level": "security_admin",
+    "status": "active",
+    "file_format": "md"
+  },
+  {
+    "source": "siem_alert_triage_sop.docx",
+    "title": "Splunk SIEM High-Priority Alert Triage & SOAR Playbooks",
+    "category": "Incident_Response",
+    "version": "v2.0",
+    "effective_date": "2026-01-30",
+    "access_level": "security_admin",
+    "status": "active",
+    "file_format": "docx"
+  },
+  {
+    "source": "soc_postmortem_2026_01.txt",
+    "title": "SOC Incident Post-Mortem: INC-2026-014 OAuth Consent Phishing (RESTRICTED)",
+    "category": "Incident_Response",
+    "version": "v1.0",
+    "effective_date": "2026-02-10",
+    "access_level": "security_admin",
+    "status": "active",
+    "file_format": "txt"
+  },
+  {
+    "source": "data_classification_handling_policy.pdf",
+    "title": "Corporate Data Classification & Acceptable Handling Policy",
+    "category": "Security_Compliance",
+    "version": "v3.0",
+    "effective_date": "2026-01-01",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "pdf"
+  },
+  {
+    "source": "removable_media_usb_policy.txt",
+    "title": "Removable Media, USB Storage & DLP Enforcement Policy",
+    "category": "Security_Compliance",
+    "version": "v1.5",
+    "effective_date": "2025-12-15",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "txt"
+  },
+  {
+    "source": "security_training_compliance.md",
+    "title": "Annual Security Awareness Training & Phishing Simulation Policy",
+    "category": "Security_Compliance",
+    "version": "v2.1",
+    "effective_date": "2026-01-15",
+    "access_level": "employee",
+    "status": "active",
+    "file_format": "md"
+  },
+  {
+    "source": "patch_management_sla_matrix.csv",
+    "title": "Vulnerability Remediation & Patch Management SLA Matrix",
+    "category": "Security_Compliance",
+    "version": "v2.2",
+    "effective_date": "2026-02-01",
+    "access_level": "it_support",
+    "status": "active",
+    "file_format": "csv"
+  },
+  {
+    "source": "soc2_audit_evidence_checklist.docx",
+    "title": "SOC 2 Type II & ISO 27001 IT Controls Evidence Collection Guide",
+    "category": "Security_Compliance",
+    "version": "v1.4",
+    "effective_date": "2026-01-20",
+    "access_level": "it_support",
+    "status": "active",
+    "file_format": "docx"
+  },
+  {
+    "source": "vendor_security_assessment_sop.csv",
+    "title": "Third-Party SaaS Vendor Security Review & Risk Tiers",
+    "category": "Security_Compliance",
+    "version": "v1.3",
+    "effective_date": "2025-12-20",
+    "access_level": "security_admin",
+    "status": "active",
+    "file_format": "csv"
+  }
+]

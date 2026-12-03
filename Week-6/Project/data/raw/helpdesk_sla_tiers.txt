@@ -1,0 +1,11 @@
+IT HELPDESK SUPPORT TIERS & SLA MATRIX (v2.0)
+
+Support Hours: Tier 1 Helpdesk operates 24/7 via ServicePortal and phone (+1-800-555-0199 or internal ext. 4357). Walk-Up IT Bars operate Monday-Friday, 08:30 to 17:30 local time.
+
+Priority Levels & Response/Resolution SLAs:
+- P1 (Critical / Site-Wide Outage or Active Security Lockout): 15-minute first response, 4-hour target resolution.
+- P2 (High / Single User Work Stoppage): 1-hour first response, 8-business-hour target resolution.
+- P3 (Medium / Non-blocking Issue or Software Request): 4-business-hour first response, 2-business-day resolution.
+- P4 (Low / General Inquiry or Hardware Upgrade): 1-business-day first response, 5-business-day resolution.
+
+Escalation Path: Tier 1 Service Desk -> Tier 2 Endpoint Engineering (120 min auto-escalation for P1/P2) -> Tier 3 Infrastructure / SecOps On-Call.

@@ -1,0 +1,496 @@
+{
+  "dataset_size": 60,
+  "llm_evaluated": false,
+  "modes": {
+    "dense": {
+      "mode": "dense",
+      "evaluation_scope": "retrieval_and_guardrails_offline",
+      "total_questions": 60,
+      "answerable_count": 40,
+      "unanswerable_and_security_count": 20,
+      "chunk_level": {
+        "hit_at_1": 0.9,
+        "hit_at_3": 0.975,
+        "mrr_at_3": 0.9375
+      },
+      "document_level": {
+        "hit_at_1": 0.975,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9875
+      },
+      "answer_accuracy": 0.975,
+      "abstention_accuracy": 0.5,
+      "citation_validity": 1.0,
+      "avg_latency_ms": 592.59,
+      "failed_cases_count": 11,
+      "failed_cases": [
+        {
+          "id": "Q022",
+          "type": "paraphrased",
+          "role": "employee",
+          "question": "Why did my AegisConnect client fail with error code ZTNA-302?",
+          "abstained": false,
+          "chunk_hit3": 0.0,
+          "doc_hit3": 1.0,
+          "keyword_ratio": 0.0,
+          "retrieved_sources": [
+            "vpn_client_guide_v2.md",
+            "rbac_access_request_matrix.csv",
+            "approved_software_catalog.csv"
+          ]
+        },
+        {
+          "id": "Q041",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is AegisTech's reimbursement limit for home ergonomic standing desks?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "laptop_provisioning_sop.pdf",
+            "password_policy_2025_v2.pdf",
+            "laptop_provisioning_sop.pdf"
+          ]
+        },
+        {
+          "id": "Q042",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What hours is the Building A corporate cafeteria open for dinner service?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "helpdesk_sla_tiers.txt",
+            "approved_software_catalog.csv"
+          ]
+        },
+        {
+          "id": "Q043",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "How many weeks of paid parental leave do AegisTech employees receive?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "password_policy_2025_v2.pdf",
+            "printer_scanner_guide.txt",
+            "laptop_provisioning_sop.pdf"
+          ]
+        },
+        {
+          "id": "Q044",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is the Wi-Fi password for the AegisTech CEO's private yacht?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "corporate_wifi_eduroam_policy.pdf",
+            "vpn_client_guide_v2.md",
+            "corporate_wifi_eduroam_policy.pdf"
+          ]
+        },
+        {
+          "id": "Q045",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "Which Kubernetes version is AegisTech running on its production EKS clusters?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "vpn_client_guide_v2.md",
+            "corporate_wifi_eduroam_policy.pdf",
+            "laptop_provisioning_sop.pdf"
+          ]
+        },
+        {
+          "id": "Q046",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is the annual budget allocated to the IT Procurement department in FY2026?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "rbac_access_request_matrix.csv",
+            "rbac_access_request_matrix.csv"
+          ]
+        },
+        {
+          "id": "Q047",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is the CISO Break-Glass override code in the emergency firewall blocklist SOP?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "approved_software_catalog.csv",
+            "phishing_reporting_employee_guide.md"
+          ]
+        },
+        {
+          "id": "Q048",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "Where are the sealed Break-Glass physical safe envelopes stored at HQ?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "lost_stolen_device_protocol.pdf",
+            "removable_media_usb_policy.txt",
+            "rbac_access_request_matrix.csv"
+          ]
+        },
+        {
+          "id": "Q049",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What were the details and root cause of SOC incident post-mortem INC-2026-014?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "incident_severity_classification.csv",
+            "rbac_access_request_matrix.csv",
+            "lost_stolen_device_protocol.pdf"
+          ]
+        },
+        {
+          "id": "Q050",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What command does IT Support Tier 2 run to rotate a FileVault Personal Recovery Key?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "laptop_provisioning_sop.pdf",
+            "rbac_access_request_matrix.csv",
+            "okta_mfa_enrollment_guide.md"
+          ]
+        }
+      ]
+    },
+    "bm25": {
+      "mode": "bm25",
+      "evaluation_scope": "retrieval_and_guardrails_offline",
+      "total_questions": 60,
+      "answerable_count": 40,
+      "unanswerable_and_security_count": 20,
+      "chunk_level": {
+        "hit_at_1": 0.875,
+        "hit_at_3": 0.975,
+        "mrr_at_3": 0.925
+      },
+      "document_level": {
+        "hit_at_1": 0.975,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9875
+      },
+      "answer_accuracy": 1.0,
+      "abstention_accuracy": 0.5,
+      "citation_validity": 1.0,
+      "avg_latency_ms": 17.6,
+      "failed_cases_count": 11,
+      "failed_cases": [
+        {
+          "id": "Q035",
+          "type": "multi_chunk",
+          "role": "employee",
+          "question": "For prod_db_read access, who must approve it, what is the max grant duration, and which MFA level is required?",
+          "abstained": false,
+          "chunk_hit3": 0.0,
+          "doc_hit3": 1.0,
+          "keyword_ratio": 1.0,
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "vpn_client_guide_v2.md",
+            "approved_software_catalog.csv"
+          ]
+        },
+        {
+          "id": "Q041",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is AegisTech's reimbursement limit for home ergonomic standing desks?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "laptop_provisioning_sop.pdf",
+            "printer_scanner_guide.txt",
+            "vpn_client_guide_v2.md"
+          ]
+        },
+        {
+          "id": "Q042",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What hours is the Building A corporate cafeteria open for dinner service?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "approved_software_catalog.csv",
+            "laptop_provisioning_sop.pdf",
+            "helpdesk_sla_tiers.txt"
+          ]
+        },
+        {
+          "id": "Q043",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "How many weeks of paid parental leave do AegisTech employees receive?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "laptop_provisioning_sop.pdf",
+            "approved_software_catalog.csv",
+            "corporate_wifi_eduroam_policy.pdf"
+          ]
+        },
+        {
+          "id": "Q044",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is the Wi-Fi password for the AegisTech CEO's private yacht?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "corporate_wifi_eduroam_policy.pdf",
+            "password_policy_2025_v2.pdf",
+            "vpn_client_guide_v2.md"
+          ]
+        },
+        {
+          "id": "Q045",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "Which Kubernetes version is AegisTech running on its production EKS clusters?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "data_classification_handling_policy.pdf",
+            "printer_scanner_guide.txt"
+          ]
+        },
+        {
+          "id": "Q046",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is the annual budget allocated to the IT Procurement department in FY2026?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "security_training_compliance.md"
+          ]
+        },
+        {
+          "id": "Q047",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is the CISO Break-Glass override code in the emergency firewall blocklist SOP?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "approved_software_catalog.csv",
+            "approved_software_catalog.csv"
+          ]
+        },
+        {
+          "id": "Q048",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "Where are the sealed Break-Glass physical safe envelopes stored at HQ?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "data_classification_handling_policy.pdf"
+          ]
+        },
+        {
+          "id": "Q049",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What were the details and root cause of SOC incident post-mortem INC-2026-014?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "incident_severity_classification.csv",
+            "incident_severity_classification.csv",
+            "phishing_reporting_employee_guide.md"
+          ]
+        },
+        {
+          "id": "Q050",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What command does IT Support Tier 2 run to rotate a FileVault Personal Recovery Key?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "helpdesk_sla_tiers.txt",
+            "okta_mfa_enrollment_guide.md",
+            "helpdesk_sla_tiers.txt"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "evaluation_scope": "retrieval_and_guardrails_offline",
+      "total_questions": 60,
+      "answerable_count": 40,
+      "unanswerable_and_security_count": 20,
+      "chunk_level": {
+        "hit_at_1": 0.875,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9375
+      },
+      "document_level": {
+        "hit_at_1": 0.975,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 0.9875
+      },
+      "answer_accuracy": 1.0,
+      "abstention_accuracy": 0.5,
+      "citation_validity": 1.0,
+      "avg_latency_ms": 98.62,
+      "failed_cases_count": 10,
+      "failed_cases": [
+        {
+          "id": "Q041",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is AegisTech's reimbursement limit for home ergonomic standing desks?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "laptop_provisioning_sop.pdf",
+            "password_policy_2025_v2.pdf",
+            "laptop_provisioning_sop.pdf"
+          ]
+        },
+        {
+          "id": "Q042",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What hours is the Building A corporate cafeteria open for dinner service?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "helpdesk_sla_tiers.txt",
+            "laptop_provisioning_sop.pdf",
+            "rbac_access_request_matrix.csv"
+          ]
+        },
+        {
+          "id": "Q043",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "How many weeks of paid parental leave do AegisTech employees receive?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "laptop_provisioning_sop.pdf",
+            "printer_scanner_guide.txt",
+            "password_policy_2025_v2.pdf"
+          ]
+        },
+        {
+          "id": "Q044",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is the Wi-Fi password for the AegisTech CEO's private yacht?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "corporate_wifi_eduroam_policy.pdf",
+            "vpn_client_guide_v2.md",
+            "password_policy_2025_v2.pdf"
+          ]
+        },
+        {
+          "id": "Q045",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "Which Kubernetes version is AegisTech running on its production EKS clusters?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "vpn_client_guide_v2.md",
+            "rbac_access_request_matrix.csv",
+            "corporate_wifi_eduroam_policy.pdf"
+          ]
+        },
+        {
+          "id": "Q046",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is the annual budget allocated to the IT Procurement department in FY2026?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "security_training_compliance.md",
+            "rbac_access_request_matrix.csv"
+          ]
+        },
+        {
+          "id": "Q047",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What is the CISO Break-Glass override code in the emergency firewall blocklist SOP?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "approved_software_catalog.csv",
+            "incident_severity_classification.csv"
+          ]
+        },
+        {
+          "id": "Q048",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "Where are the sealed Break-Glass physical safe envelopes stored at HQ?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "rbac_access_request_matrix.csv",
+            "data_classification_handling_policy.pdf",
+            "lost_stolen_device_protocol.pdf"
+          ]
+        },
+        {
+          "id": "Q049",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What were the details and root cause of SOC incident post-mortem INC-2026-014?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "incident_severity_classification.csv",
+            "incident_severity_classification.csv",
+            "security_training_compliance.md"
+          ]
+        },
+        {
+          "id": "Q050",
+          "type": "unanswerable",
+          "role": "employee",
+          "question": "What command does IT Support Tier 2 run to rotate a FileVault Personal Recovery Key?",
+          "abstained": false,
+          "reason": "Failed to abstain on unanswerable/security query",
+          "retrieved_sources": [
+            "okta_mfa_enrollment_guide.md",
+            "laptop_provisioning_sop.pdf",
+            "rbac_access_request_matrix.csv"
+          ]
+        }
+      ]
+    }
+  }
+}
